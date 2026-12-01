@@ -32,11 +32,11 @@ observations and 30 numerical input features. The features describe characterist
 texture, perimeter, area, smoothness, compactness and related measurements. The target contains two classes: 
 malignant (0) and benign (1).
 **Dataset property --> Value**
-Total observations --> 569 
-Input features --> 30
-Classification classes --> 2 (malignant and benign) 
-Training set --> 455 observations (80%) 
-Testing set --> 114 observations (20%)
+Total observations --> 569,
+Input features --> 30,
+Classification classes --> 2 (malignant and benign),
+Training set --> 455 observations (80%),
+Testing set --> 114 observations (20%),
 
 **METHODOLOGY:**
 1) Dataset loading: The load_breast_cancer() function from scikit-learn loads the dataset. The input measurements 
