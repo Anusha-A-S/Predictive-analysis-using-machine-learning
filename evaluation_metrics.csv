@@ -1,0 +1,6 @@
+Metric,Value
+Accuracy,0.956140350877193
+Precision (malignant),0.9512195121951219
+Recall (malignant),0.9285714285714286
+F1-score (malignant),0.9397590361445783
+ROC-AUC (benign as positive),0.988095238095238
