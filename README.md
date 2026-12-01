@@ -1,2 +1,16 @@
 # Predictive-analysis-using-machine-learning
 Breast Cancer Classification Using Random Forest 
+COMPANY: CODTECH IT SOLUTIONS
+
+NAME: ANUSHA ASHOK SANNINGAPPANAVAR
+
+INTERN ID: CITS7383
+
+DOMAIN: DATA ANALYTICS
+
+DURATION: 8 WEEKS
+
+MENTOR: NEELA SANTOSH
+
+DISCRIPTION:
+
