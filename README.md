@@ -31,7 +31,7 @@ The project uses the Breast Cancer Wisconsin Diagnostic dataset distributed with
 observations and 30 numerical input features. The features describe characteristics of cell nuclei, including radius, 
 texture, perimeter, area, smoothness, compactness and related measurements. The target contains two classes: 
 malignant (0) and benign (1).
-**Dataset property --> Value**
+**Dataset property --> Value:**
 Total observations --> 569,
 Input features --> 30,
 Classification classes --> 2 (malignant and benign),
